@@ -2,3 +2,4 @@ ultralytics
 streamlit
 torch
 opencv-python-headless
+pyyaml
