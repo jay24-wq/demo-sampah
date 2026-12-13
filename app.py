@@ -228,6 +228,39 @@ html, body, .stApp, [class*="st-"], button, input, textarea {
 [data-testid="stHeader"] { background: transparent; }
 #MainMenu, footer { visibility: hidden; }
 
+/* Pastikan semua teks terbaca walau tema gelap bawaan Streamlit yang aktif */
+.stApp, .stApp p, .stApp li, .stApp label,
+[data-testid="stWidgetLabel"], [data-testid="stWidgetLabel"] p,
+[data-testid="stRadio"] label, [data-testid="stRadio"] label p,
+[data-testid="stMarkdownContainer"],
+[data-testid="stSlider"] [data-testid="stTickBarMin"],
+[data-testid="stSlider"] [data-testid="stTickBarMax"] { color: var(--ink); }
+
+[data-testid="stFileUploaderDropzone"] {
+  background: var(--surface) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 12px !important;
+}
+[data-testid="stFileUploaderDropzone"],
+[data-testid="stFileUploaderDropzone"] small,
+[data-testid="stFileUploaderDropzone"] span,
+[data-testid="stFileUploaderFile"],
+[data-testid="stFileUploaderFile"] * { color: var(--ink-soft) !important; }
+[data-testid="stFileUploaderDropzone"] button,
+[data-testid="stCameraInput"] button {
+  background: var(--surface) !important;
+  border: 1px solid #CFCCC2 !important;
+  border-radius: 12px !important;
+}
+[data-testid="stFileUploaderDropzone"] button,
+[data-testid="stFileUploaderDropzone"] button *,
+[data-testid="stCameraInput"] button,
+[data-testid="stCameraInput"] button * { color: var(--ink) !important; }
+
+[data-baseweb="select"] > div { background: var(--surface) !important; }
+[data-baseweb="select"] *, [data-baseweb="menu"] * { color: var(--ink) !important; }
+[data-baseweb="menu"] { background: var(--surface) !important; }
+
 /* Header */
 .hdr { padding: 4px 2px 20px; }
 .hdr h1 {
