@@ -1,4 +1,4 @@
 ultralytics
-gradio
+streamlit
 torch
 opencv-python-headless
